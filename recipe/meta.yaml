@@ -1,5 +1,5 @@
 {% set name = "txmongo" %}
-{% set version = "26.0.0" %}
+{% set version = "26.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 9e530e73d770c3d1d44357463d7055b605869f8d3aab4f0c86b37be20d450488
+  sha256: 942a6bae3beadc89123e899cd6ee37fc55f1b802ebc93ca8fc37c39baf2a119c
 
 build:
   noarch: python
